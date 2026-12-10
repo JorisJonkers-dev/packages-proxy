@@ -26,7 +26,7 @@ permissions: {}
 
 jobs:
   publish-packages-proxy:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@48fcba8b143567e12716f4b77b9a3ab211719ffd # v0.50.1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@v1
     with:
       require-package-proxy: true
       image-name: packages-proxy
